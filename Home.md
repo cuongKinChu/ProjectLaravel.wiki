@@ -1,0 +1,1 @@
+Các sản phẩm khởi tại mẫu sẽ bị mất hình ảnh đồng thời chức năng thêm và sửa sản phẩm thì phần upload hình ảnh sẽ ko sử dụng được, bởi vì hình ảnh được lưu trong storage nhưng khi up lên git thì sẽ loại bỏ thư mục storage, để sử dụng được chức năng thêm sản phẩm, vui lòng chạy **php artisan storage:link**
